@@ -1,0 +1,9 @@
+{
+  "version": "1.1.24",
+  "releasedAt": "2026-12-05T22:55:07.695Z",
+  "repo": "pietroamadeu9-rgb/flow-novela-studio-updates",
+  "branch": "main",
+  "versionUrl": "https://raw.githubusercontent.com/pietroamadeu9-rgb/flow-novela-studio-updates/main/version.json",
+  "zipUrl": "https://raw.githubusercontent.com/pietroamadeu9-rgb/flow-novela-studio-updates/main/Flow_Novela_Studio_Instalador.zip",
+  "notes": "v1.1.24: Isolamento definitivo de processos msedge.exe no Pool de Contas Worker, bloqueio total de SSO/WAM do Windows e despertar instantaneo MV3 em /worker-home"
+}
