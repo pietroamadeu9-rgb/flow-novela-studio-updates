@@ -1,0 +1,9 @@
+{
+  "version": "1.1.34",
+  "releasedAt": "2026-12-11T13:12:26.273Z",
+  "repo": "pietroamadeu9-rgb/flow-novela-studio-updates",
+  "branch": "main",
+  "versionUrl": "https://raw.githubusercontent.com/pietroamadeu9-rgb/flow-novela-studio-updates/main/version.json",
+  "zipUrl": "https://raw.githubusercontent.com/pietroamadeu9-rgb/flow-novela-studio-updates/main/Flow_Novela_Studio_Instalador.zip",
+  "notes": "v1.1.34: Correcao cirurgica de troca de conta no meio da novela no Modo MuseAI (deteccao automatica de troca de conta ultimaContaMuse / falha ou limite em thread antiga -> abertura automatica de https://www.muse.ai/thread/new limpo, continuacao inteligente a partir de 01_Referencias e 02_Imagens_Base ja salvos no PC via DataTransfer pulando 100% a Aba 1 quando imagens ja existem, e status lateral Parcial / Revisar (X/Y) sem falso Concluido)"
+}
