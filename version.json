@@ -1,0 +1,9 @@
+{
+  "version": "1.1.41",
+  "releasedAt": "2026-12-18T00:56:34.797Z",
+  "repo": "pietroamadeu9-rgb/flow-novela-studio-updates",
+  "branch": "main",
+  "versionUrl": "https://raw.githubusercontent.com/pietroamadeu9-rgb/flow-novela-studio-updates/main/version.json",
+  "zipUrl": "https://raw.githubusercontent.com/pietroamadeu9-rgb/flow-novela-studio-updates/main/Flow_Novela_Studio_Instalador.zip",
+  "notes": "v1.1.41 (Ext v2.0.65): Estabilizacao definitiva de captura e continuidade MuseAI — zero ping no chat durante extracao/resgate, busca no ultimo turno real com midia, relogio separado Aba 1 (4s/60s) vs Aba 2, fluxo continuo N/N com salvamento parcial + 1 retry cirurgico apenas do faltante sem travar navegador e deteccao imediata de limite diario/semanal."
+}
